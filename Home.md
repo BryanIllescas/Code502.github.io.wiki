@@ -16,28 +16,4 @@ Integra la funcionalidad del compilador en tu página web utilizando llamadas AJ
 Despliegue en un servidor web:
 Finalmente, despliega tu página web y el compilador en un servidor web para que los usuarios puedan acceder a él a través de un navegador.
 
-if: "si_partitura"
-else: "si_no_partitura"
-while: "mientras_haya_musica"
-for: "por_c_musica"
-int: "numero_entero"
-float: "numero_flotante"
-char: "caracter"
-string: "instrumento"
-true: "vledadero"
-false: "flaso"
-return: "devuelta"
-break: "quiebreinterr"
-continue: "continuar"
-function: "estrategia"
-class: "equipo"
-extends: "pase_filtrado"
-import: "Salida_de_jugador”
-export: "Ingreso_de_jugador"
-try: "intentar"
-catch: "atrapar_error"
-case: "caso_de_juego"
-switch: "cambio_de_estrategia"
-default: "Titular"
-static: "Quietud"
-final: "final_de_la_orquesta"
+
