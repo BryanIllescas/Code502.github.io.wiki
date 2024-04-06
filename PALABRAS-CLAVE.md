@@ -51,14 +51,123 @@
 |WHILE          |[mientras_suena_la_melodia]|
 
 
-*Como usar Melodía_abstracta *
+**Como usar Melodía_abstracta**
  ```javascript
 Melodía_abstracta miMelodía = new Melodía_abstracta();
 
 }
+```
+**Como usar Afirmar_el_acorde**
+ ```javascript
+afirmar_el_acorde (miAcorde == 7) : "El acorde no es 7";
 
-
-
+}
+```
+**Como usar Acorde_booleano**
+ ```javascript
+Acorde_booleano acorde = verdadero;
+}
+```
+**Como usar Pausa_musical**
+ ```javascript
+pausa_musical:
+mientras (verdadero) {
+    pausa_musical;
+}
+```
+**Como usar Compas_byte**
+ ```javascript
+Compás_byte compás = 127;
+```
+**Como usar caso_total**
+ ```javascript
+cambio_de_tono (nota) {
+    caso "do":
+        System.out.println("Es una nota do");
+        pausa_musical;
+    valor_por_defecto:
+        System.out.println("No es una nota do");
+}
+```
+**Como usar Capturar_el_ritmo**
+ ```javascript
+intentar_melodía {
+    lanzar_un_acorde();
+} capturar_el_ritmo (Excepcion_melodía e) {
+    System.out.println("¡Error en la melodía!");
+}
+```
+**Como usar Caracter_musical**
+ ```javascript
+Carácter_musical Carácter_musical = 'A';
+```
+**Como usar Clase_de_instrumento**
+ ```javascript
+Clase_de_instrumento miInstrumento = nuevo Clase_de_instrumento();
+```
+**Como usar Continuar_con_la_melodia**
+ ```javascript
+continuar_con_la_melodía:
+por_la_melodía (int i = 0; i < 10; i++) {
+    si_suena_la_melodía (i == 5) {
+        continuar_con_la_melodía;
+    }
+    System.out.println(i);
+}
+```
+**Como usar Valor_por_defecto**
+ ```javascript
+int nota = 10;
+cambio_de_tono (nota) {
+    caso 1:
+        System.out.println("Es un la");
+        pausa_musical;
+    valor_por_defecto:
+        System.out.println("No es un la");
+}
+```
+**Como usar Hacer_sonar**
+ ```javascript
+hacer_sonar {
+    System.out.println("Repetir hasta que suene bien");
+}  mientras (!suenaBien());
+```
+**Como usar Doble_nota**
+ ```javascript
+Doble_nota Doble_nota = 3.14;
+```
+**Como usar Alternativa_musical**
+ ```javascript
+si_suena_la_melodía (x > 0) {
+    System.out.println("x es positivo");
+} alternativa_musical {
+    System.out.println("x es negativo");
+}
+```
+**Como usar Enumeracion__de_acordes**
+ ```javascript
+enumeración_de_acordes {
+    DO, RE, MI, FA, SOL, LA, SI
+}
+```
+**Como usar Extender_la_composicion**
+ ```javascript
+clase MiClase implementa Interfaz_musical {
+    // Código de la clase
+}
+```
+**Como usar Final_de_una_seccion**
+ ```javascript
+final int Constante_de_tempo = 60;
+```
+**Como usar Finalmente_una_resolucion**
+ ```javascript
+FALTA PONER ESTE 
+```
+**Como usar Flotar_en_un_ritmo]**
+ ```javascript
+FALTA PONER ESTE 
+```
 
 
 
