@@ -1,183 +1,277 @@
-| PALABRA CLAVE | CODE502            | 
-|---------------|-----------------  | 
-| ABSTRACT      |[Melodia_Abstracta]| 
-| ASSERT        |[Afirmar_el_acorde]
-| BOOLEAN       |[Acorde_booleano]  | 
-| BREAK         |[Pausa_musical]
-| BAYTE         |[Compas_bayte]     | 
-| CASE          |[Caso_total]
-| CATCH         |[Capturar_el_ritmo]| 
-| CHAR          |[Caracter_musical]
-| CLASS         |[Clase_de_instrumento]        | 
-| CONTINUE      |[Continuar_con_la_melodia]
-| DEFAULT       |[Valor_por_defecto]        | 
-| DO            |[Hacer_sonar]
-| DOUBLE        |[Doble_nota]        | 
-| ELSE          |[Alternativa_musical]
-| ENUM          |[Enumeracion__de_acordes]        | 
-| EXTENDS       |[Extender_la_composicion]         |  
-| FINAL         |[Final_de_una_seccion]    | 
-| FINALLY       |[Finalmente_una_resolucion]| 
-|FLOAT          |[Flotar_en_un_ritmo]| 
-|FOR            |[Por_la_melodia]| 
-| GOTO          | [Ir_a_una_seccion]  | 
-|IF             |[Si_suena_la_melodia]| 
-| IMPLEMENTS    |[Implementar_una_tecnica]         | 
-|IMPORT         |[Importar_una_melodia]| 
-| INSTANCEOF    |[Instancia_de_un_sonido]| 
-|INT            |[intencificar_la_melodia]| 
-| INTERFACE     |[interfaz_musical]|                 | 
-|LONG           |[largo_tiempo]| 
-| NATIVE        |[Sonido_nativo]          | 
-|NEW            |[Nuevo_tema]| 
-| PACKAGE       |[Paquete_de_sonidos]         | 
-|PRIVATE        |[Melodia_privada]| 
-|PROTECTED      |[protegido_ritmo]| 
-|PUBLIC         |[publico_acorde]|
-|RETURN         |[retorno_a_la_melodia]| 
-|SHORT          |[corta_duracion| 
-| STATIC        |[estatico_sonido]        | 
-| STRICTFP      |[estrictamente_un_punto_flotante]         | 
-| SUPER         |[superposicion_de_acordes]   | 
-|SWITCH         |[cambio_de_tono]| 
-| SYNCHRONIZED  |[sincronizado_tempo]         | 
-|THIS           |[Este_sonido]| 
-| THROW         |[Lanzar_un_acorde]        | 
-| THROWS        |[Lanzamientos_musicales]       | 
-| TRANSIENT     |[transitorio_ritmo]      | 
-| TRY           |[intentar_melodia]        | 
-|VOID           |[vacio de sonido]| 
-| VOLATILE      |[volatil_acorde]        | 
-|WHILE          |[mientras_suena_la_melodia]|
+### Declaración/Definición:
+
+| PALABRA CLAVE | CODE502                 | 
+|---------------|-------------------------| 
+| abstract      | [NotAbstracta]             | 
+| class         | [ClaseMusical]                 |
+| enum          | [EnumerarNota]              | 
+| extends       | [ExtenderTempo]              |
+| final         | [FinalCancion]                 | 
+| implements    | [ImplementarRitmo]           |
+| interface     | [Interfaz]              | 
+| native        | [RitmoNativo]                |
+| strictfp      | [EstrictoFP]            | 
+| synchronized  | [SincronizarTempo]           |
+
+### Control de Flujo:
+
+| PALABRA CLAVE | CODE502        | 
+|---------------|----------------| 
+| break         | [PausaMusica]        | 
+| case          | [NotaCaso]         |
+| continue      | [ContinuarMusica]    | 
+| default       | [NotaDefecto]      |
+| do            | [NotaDo]        | 
+| else          | [NotaAlternativa]  |
+| for           | [NotaPor]          | 
+| if            | [NotaSi]           |
+| return        | [RegresarNota]      | 
+| switch        | [CambioRitmo]       |
+| while         | [MientrasSuena]     |
+
+### Modificadores de Acceso:
+
+| PALABRA CLAVE | CODE502        | 
+|---------------|----------------| 
+| private       | [CancionPrivada]      | 
+| protected     | [CancionProtegida]     |
+| public        | [CancionPublica]      | 
+
+### Clases y Métodos:
+
+| PALABRA CLAVE | CODE502         | 
+|---------------|-----------------| 
+| this          | [EsteRitmo]          | 
+| super         | [SuperposicionRitmo] |
+
+### Manejo de Excepciones:
+
+| PALABRA CLAVE | CODE502           | 
+|---------------|-------------------| 
+| catch         | [CapturaSonido]         | 
+| finally       | [SonidoFinal]      |
+| throw         | [LanzarSonido]          | 
+| throws        | [LanzamientosSonidos]    |
+| try           | [IntentarSonido]        |
+
+### Tipos de Datos Primitivos:
+
+| PALABRA CLAVE | CODE502             | 
+|---------------|---------------------| 
+| boolean       | [NotaBooleana]      | 
+| byte          | [NotaB]             |
+| char          | [NotaC]           | 
+| double        | [NotaDoble]         |
+| float         | [NotaFa]       | 
+| int           | [NotaNum]  |
+| long          | [TempoLa]       | 
+| short         | [NotaCorta]     |
+| void          | [NotaVacia]       |
+
+### Constantes:
+
+| PALABRA CLAVE | CODE502         | 
+|---------------|-----------------| 
+| const         | letra |
+
+### Control de Flujo en Iteradores:
+
+| PALABRA CLAVE | CODE502           | 
+|---------------|-------------------| 
+| assert        | AfirmarTema |
+
+### Control de Flujo en Bucles:
+
+| PALABRA CLAVE | CODE502         | 
+|---------------|-----------------| 
+| goto          | IrTema |
+
+### Control de Flujo en Condicionales:
+
+| PALABRA CLAVE | CODE502        | 
+|---------------|----------------| 
+| enum          | [EnumerarNota]     |
+
+### Manejo de Memoria:
+
+| PALABRA CLAVE | CODE502        | 
+|---------------|----------------| 
+| new           | [NuevoTema]    |
+
+### Manejo de Paquetes:
+
+| PALABRA CLAVE | CODE502           | 
+|---------------|-------------------| 
+| import        | [ImportarRitmo] | 
+| package       | [PaqueteRitmo]    |
+
+### Otras Palabras Reservadas:
+
+| PALABRA CLAVE | CODE502         | 
+|---------------|-----------------| 
+| false         | [Falso] |
+| null          | [Nulo] |
+| true          | [Verdadero] |
 
 
-**Como usar Melodía_abstracta**
- ```javascript
-Melodía_abstracta miMelodía = new Melodía_abstracta();
+** Declaración/Definición:  **
 
-}
+** Como usar NotAbstracta **
+```java
+NotAbstracta miNota = nuevo NotAbstracta(); 
 ```
-**Como usar Afirmar_el_acorde**
- ```javascript
-afirmar_el_acorde (miAcorde == 7) : "El acorde no es 7";
 
+** Como usar ClaseMusical **
+```java
+ClaseMusical miInstrumento = nuevo ClaseMusical();
+```
+
+** Como usar EnumerarNota **
+```java
+EnumerarNota miEnum = EnumerarNota.DO;
+```
+
+** Como usar ExtenderTempo **
+```java
+ClaseMusical extiende ExtenderTempo {
+    // Código de la clase ClaseMusical
 }
 ```
-**Como usar Acorde_booleano**
- ```javascript
-Acorde_booleano acorde = verdadero;
+
+** Como usar FinalCancion **
+```java
+FinalCancion NotaNum MAXIMO = 100;
+```
+
+** Como usar ImplementarRitmo **
+```java
+ClaseMusical implementa ImplementarRitmo {
+    // Código de la clase ClaseMusical
 }
 ```
-**Como usar Pausa_musical**
- ```javascript
-pausa_musical:
-mientras (verdadero) {
-    pausa_musical;
+
+** Como usar Interfaz **
+```java
+Interfaz Reproducible {
+    void reproducir();
 }
 ```
-**Como usar Compas_byte**
- ```javascript
-Compás_byte compás = 127;
-```
-**Como usar caso_total**
- ```javascript
-cambio_de_tono (nota) {
-    caso "do":
-        System.out.println("Es una nota do");
-        pausa_musical;
-    valor_por_defecto:
-        System.out.println("No es una nota do");
+
+** Como usar RitmoNativo **
+```java
+EstrictoFP clase Calculadora {
+    // Código de la clase Calculadora
 }
 ```
-**Como usar Capturar_el_ritmo**
- ```javascript
-intentar_melodía {
-    lanzar_un_acorde();
-} capturar_el_ritmo (Excepcion_melodía e) {
-    System.out.println("¡Error en la melodía!");
+
+** Como usar SincronizarTempo **
+```java
+SincronizarTempo void metodoSincronizado() {
+    // Código del método sincronizado
 }
 ```
-**Como usar Caracter_musical**
- ```javascript
-Carácter_musical Carácter_musical = 'A';
-```
-**Como usar Clase_de_instrumento**
- ```javascript
-Clase_de_instrumento miInstrumento = nuevo Clase_de_instrumento();
-```
-**Como usar Continuar_con_la_melodia**
- ```javascript
-continuar_con_la_melodía:
-por_la_melodía (int i = 0; i < 10; i++) {
-    si_suena_la_melodía (i == 5) {
-        continuar_con_la_melodía;
+
+** Control de Flujo:  **
+
+** Como usar PausaMusica **
+```java
+NotaPor (NotaNum i = 0; i < 10; i++) {
+    Si (i == 5) {
+        PausaMusica;
     }
-    System.out.println(i);
+    ImprimeLetra(i);
+} 
+```
+
+** Como usar NotaCaso **
+```java
+CambioRitmo (opcion) {
+    NotaCaso:
+        ImprimeLetra("Opción seleccionada");
+        Romper;
+    PorDefecto:
+        NotaDefecto;
 }
 ```
-**Como usar Valor_por_defecto**
- ```javascript
-int nota = 10;
-cambio_de_tono (nota) {
-    caso 1:
-        System.out.println("Es un la");
-        pausa_musical;
-    valor_por_defecto:
-        System.out.println("No es un la");
+
+** Como usar ContinuarMusica **
+```java
+NotaPor (NotaNum i = 0; i < 10; i++) {
+    Si (i == 5) {
+        ContinuarMusica;
+    }
+    ImprimeLetra(i);
 }
 ```
-**Como usar Hacer_sonar**
- ```javascript
-hacer_sonar {
-    System.out.println("Repetir hasta que suene bien");
-}  mientras (!suenaBien());
-```
-**Como usar Doble_nota**
- ```javascript
-Doble_nota Doble_nota = 3.14;
-```
-**Como usar Alternativa_musical**
- ```javascript
-si_suena_la_melodía (x > 0) {
-    System.out.println("x es positivo");
-} alternativa_musical {
-    System.out.println("x es negativo");
+
+** Como usar NotaDefecto **
+```java
+CambioRitmo (opcion) {
+    Caso 1:
+        Imprime("Opción 1 seleccionada");
+        Romper;
+    PorDefecto:
+        NotaDefecto;
 }
 ```
-**Como usar Enumeracion__de_acordes**
- ```javascript
-enumeración_de_acordes {
-    DO, RE, MI, FA, SOL, LA, SI
+
+** Como usar NotaDo **
+```java
+Hacer {
+    ImprimeLetra(i);
+} MientrasSuena (i < 5);
+```
+
+** Como usar NotaAlternativa **
+```java
+Si (condicion) {
+    // Código si la condición es verdadera
+} OtraCosa {
+    NotaAlternativa;
 }
 ```
-**Como usar Extender_la_composicion**
- ```javascript
-clase MiClase implementa Interfaz_musical {
-    // Código de la clase
+
+** Como usar NotaPor **
+```java
+NotaPor (NotaNum i = 0; i < 5; i++) {
+    ImprimeLetra(i);
 }
 ```
-**Como usar Final_de_una_seccion**
- ```javascript
-final int Constante_de_tempo = 60;
-```
-**Como usar Finalmente_una_resolucion**
- ```javascript
-FALTA PONER ESTE 
-```
-**Como usar Flotar_en_un_ritmo]**
- ```javascript
-FALTA PONER ESTE 
+
+** Como usar NotaSi **
+```java
+NotaSi (temperatura > 30) {
+    NotaSi;
+}
 ```
 
+** Como usar RegresarNota **
+```java
+NotaNum sumar(NotaNum a, NotaNum b) {
+    RegresarNota a + b;
+}
+```
 
+** Como usar CambioRitmo **
+```java
+CambioRitmo (diaSemana) {
+    Caso 1:
+        Imprime("Lunes");
+        Romper;
+    Caso 2:
+        Imprime("Martes");
+        Romper;
+    // Resto de los casos
+}
+```
 
-
-
-
-
-
-
-
-
+** Como usar MientrasSuena **
+```java
+NotaNum i = 0;
+MientrasSuena (i < 5) {
+    ImprimeLetra(i);
+    i++;
+}
+```
 
 
