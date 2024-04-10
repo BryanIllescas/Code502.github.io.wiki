@@ -105,6 +105,15 @@
 | import        | [ImportarRitmo] | 
 | package       | [PaqueteRitmo]    |
 
+### operadores:
+
+Suma | +
+-- | --
+Resta | -
+Multiplicación | *
+División | /
+Asignación | =
+
 ### Otras Palabras Reservadas:
 
 | PALABRA CLAVE | CODE502         | 
