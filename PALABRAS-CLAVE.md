@@ -12,7 +12,7 @@
 | native        | [RitmoNativo]                |
 | strictfp      | [EstrictoFP]            | 
 | synchronized  | [SincronizarTempo]           |
-
+| static  | [album]           |
 ### Control de Flujo:
 
 | PALABRA CLAVE | CODE502        | 
