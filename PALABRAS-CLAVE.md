@@ -57,7 +57,8 @@
 ### Tipos de Datos Primitivos:
 
 | PALABRA CLAVE | CODE502             | 
-|---------------|---------------------| 
+|---------------|---------------------|
+| String        | [Coro]              |  
 | boolean       | [NotaBooleana]      | 
 | byte          | [NotaB]             |
 | char          | [NotaC]           | 
